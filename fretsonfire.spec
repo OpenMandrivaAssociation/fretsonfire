@@ -1,7 +1,7 @@
 Summary:	Frets On Fire
 Name:		fretsonfire
 Version:	1.3.110
-Release:	2
+Release:	3
 Group:		Games/Arcade
 License:	GPLv2
 URL:		https://fretsonfire.sourceforge.net/
